@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/rsinglacodes/LeetCode/tree/master/0451-sort-characters-by-frequency) |
 | [0454-4sum-ii](https://github.com/rsinglacodes/LeetCode/tree/master/0454-4sum-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/rsinglacodes/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [0740-delete-and-earn](https://github.com/rsinglacodes/LeetCode/tree/master/0740-delete-and-earn) |
 | [0811-subdomain-visit-count](https://github.com/rsinglacodes/LeetCode/tree/master/0811-subdomain-visit-count) |
 ## Floyd's Cycle Finding Algorithm
 |  |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/rsinglacodes/LeetCode/tree/master/0414-third-maximum-number) |
 | [0454-4sum-ii](https://github.com/rsinglacodes/LeetCode/tree/master/0454-4sum-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/rsinglacodes/LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [0740-delete-and-earn](https://github.com/rsinglacodes/LeetCode/tree/master/0740-delete-and-earn) |
 | [0811-subdomain-visit-count](https://github.com/rsinglacodes/LeetCode/tree/master/0811-subdomain-visit-count) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rsinglacodes/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/rsinglacodes/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -116,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/rsinglacodes/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/rsinglacodes/LeetCode/tree/master/0213-house-robber-ii) |
 | [0509-fibonacci-number](https://github.com/rsinglacodes/LeetCode/tree/master/0509-fibonacci-number) |
+| [0740-delete-and-earn](https://github.com/rsinglacodes/LeetCode/tree/master/0740-delete-and-earn) |
 ## String
 |  |
 | ------- |
