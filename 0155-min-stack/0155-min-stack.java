@@ -1,60 +1,32 @@
 class MinStack {
-    // int arr[];
-    // int top;
     Stack<Integer> stack;
-    Stack<Integer> minStack;
+    Stack<Integer> minstack;
+
     public MinStack() {
-        // arr=new int[];
-        stack = new Stack<>();
-        minStack = new Stack<>();
-        // top=-1;
+        minstack = new Stack<>();
+        stack = new Stack<>();    
     }
     
     public void push(int value) {
         stack.push(value);
-        if(minStack.isEmpty() || value<=minStack.peek()){
-            minStack.push(value);
+        if(minstack.isEmpty() || value<=minstack.peek()){
+            minstack.add(value);
         }
-
-        // if(top==arr.length-1){
-        //     Sys
-        //     return;
-        // }
-        // arr[++top]=value;
     }
     
     public void pop() {
-        if(stack.peek().equals(minStack.peek())){
-            minStack.pop();
+        if(stack.peek().equals(minstack.peek())){
+            minstack.pop();
         }
         stack.pop();
-
-        // if(top==-1){
-        //     return;
-        // }
-        // System.out.print(arr[top--]);
     }
     
     public int top() {
         return stack.peek();
-
-        // if(top==-1){
-        //     return -1;
-        // }
-        // return arr[top];
     }
     
     public int getMin() {
-        return minStack.peek();
-
-        // if(top==-1) return -1;
-        // int min=arr[0];
-        // for(int i=top;i>=0;i--){
-        //     if(arr[i]<=min){
-        //         min=arr[i];
-        //     }
-        // }
-        // return min;
+        return minstack.peek();
     }
 }
 
