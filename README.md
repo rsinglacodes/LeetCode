@@ -101,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/rsinglacodes/LeetCode/tree/master/0560-subarray-sum-equals-k) |
 | [0740-delete-and-earn](https://github.com/rsinglacodes/LeetCode/tree/master/0740-delete-and-earn) |
 | [0811-subdomain-visit-count](https://github.com/rsinglacodes/LeetCode/tree/master/0811-subdomain-visit-count) |
+| [0994-rotting-oranges](https://github.com/rsinglacodes/LeetCode/tree/master/0994-rotting-oranges) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/rsinglacodes/LeetCode/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/rsinglacodes/LeetCode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2908-minimum-sum-of-mountain-triplets-i](https://github.com/rsinglacodes/LeetCode/tree/master/2908-minimum-sum-of-mountain-triplets-i) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/rsinglacodes/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rsinglacodes/LeetCode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0226-invert-binary-tree](https://github.com/rsinglacodes/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0994-rotting-oranges](https://github.com/rsinglacodes/LeetCode/tree/master/0994-rotting-oranges) |
 ## Matrix
 |  |
 | ------- |
@@ -266,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/rsinglacodes/LeetCode/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/rsinglacodes/LeetCode/tree/master/0063-unique-paths-ii) |
 | [0073-set-matrix-zeroes](https://github.com/rsinglacodes/LeetCode/tree/master/0073-set-matrix-zeroes) |
+| [0994-rotting-oranges](https://github.com/rsinglacodes/LeetCode/tree/master/0994-rotting-oranges) |
 | [3417-zigzag-grid-traversal-with-skip](https://github.com/rsinglacodes/LeetCode/tree/master/3417-zigzag-grid-traversal-with-skip) |
 ## Simulation
 |  |
