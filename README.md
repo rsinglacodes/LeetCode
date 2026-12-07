@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0219-contains-duplicate-ii](https://github.com/rsinglacodes/LeetCode/tree/master/0219-contains-duplicate-ii) |
 | [0238-product-of-array-except-self](https://github.com/rsinglacodes/LeetCode/tree/master/0238-product-of-array-except-self) |
 | [0300-longest-increasing-subsequence](https://github.com/rsinglacodes/LeetCode/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/rsinglacodes/LeetCode/tree/master/0322-coin-change) |
 | [0347-top-k-frequent-elements](https://github.com/rsinglacodes/LeetCode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/rsinglacodes/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 | [0414-third-maximum-number](https://github.com/rsinglacodes/LeetCode/tree/master/0414-third-maximum-number) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/rsinglacodes/LeetCode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/rsinglacodes/LeetCode/tree/master/0213-house-robber-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/rsinglacodes/LeetCode/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/rsinglacodes/LeetCode/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/rsinglacodes/LeetCode/tree/master/0509-fibonacci-number) |
 | [0740-delete-and-earn](https://github.com/rsinglacodes/LeetCode/tree/master/0740-delete-and-earn) |
 ## String
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/rsinglacodes/LeetCode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/rsinglacodes/LeetCode/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0226-invert-binary-tree](https://github.com/rsinglacodes/LeetCode/tree/master/0226-invert-binary-tree) |
+| [0322-coin-change](https://github.com/rsinglacodes/LeetCode/tree/master/0322-coin-change) |
 | [0994-rotting-oranges](https://github.com/rsinglacodes/LeetCode/tree/master/0994-rotting-oranges) |
 ## Matrix
 |  |
@@ -321,4 +324,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/rsinglacodes/LeetCode/tree/master/0300-longest-increasing-subsequence) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/rsinglacodes/LeetCode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/rsinglacodes/LeetCode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
