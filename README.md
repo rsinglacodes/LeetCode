@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/rsinglacodes/LeetCode/tree/master/0015-3sum) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/rsinglacodes/LeetCode/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0042-trapping-rain-water](https://github.com/rsinglacodes/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/rsinglacodes/LeetCode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/rsinglacodes/LeetCode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/rsinglacodes/LeetCode/tree/master/0142-linked-list-cycle-ii) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/rsinglacodes/LeetCode/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/rsinglacodes/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0071-simplify-path](https://github.com/rsinglacodes/LeetCode/tree/master/0071-simplify-path) |
 | [0094-binary-tree-inorder-traversal](https://github.com/rsinglacodes/LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/rsinglacodes/LeetCode/tree/master/0144-binary-tree-preorder-traversal) |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/rsinglacodes/LeetCode/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/rsinglacodes/LeetCode/tree/master/0015-3sum) |
 | [0039-combination-sum](https://github.com/rsinglacodes/LeetCode/tree/master/0039-combination-sum) |
+| [0042-trapping-rain-water](https://github.com/rsinglacodes/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/rsinglacodes/LeetCode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/rsinglacodes/LeetCode/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/rsinglacodes/LeetCode/tree/master/0053-maximum-subarray) |
@@ -125,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/rsinglacodes/LeetCode/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/rsinglacodes/LeetCode/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/rsinglacodes/LeetCode/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/rsinglacodes/LeetCode/tree/master/0062-unique-paths) |
@@ -363,4 +367,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/rsinglacodes/LeetCode/tree/master/0146-lru-cache) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/rsinglacodes/LeetCode/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
